@@ -1,0 +1,1 @@
+NMR spectrum component
